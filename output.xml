@@ -1,0 +1,386 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<robot generator="Robot 7.3.2 (Python 3.10.7 on win32)" generated="2025-10-27T21:51:57.449514" rpa="false" schemaversion="5">
+<suite id="s1" name="Tests" source="C:\Users\abhis\OneDrive\Desktop\robot-api-tests\tests">
+<suite id="s1-s1" name="Get User Tests" source="C:\Users\abhis\OneDrive\Desktop\robot-api-tests\tests\get_user_tests.robot">
+<test id="s1-s1-t1" name="Get User Successfully" line="6">
+<kw name="Initialize Session" owner="api_resources">
+<kw name="Create Session" owner="RequestsLibrary">
+<msg time="2025-10-27T21:51:57.639332" level="INFO">Creating Session using : alias=reqres, url=https://reqres.in/api, headers={},                     cookies={}, auth=None, timeout=None, proxies=None, verify=True,                     debug=0 </msg>
+<arg>reqres</arg>
+<arg>${BASE_URL}</arg>
+<arg>verify=True</arg>
+<doc>Create Session: create a HTTP session to a server</doc>
+<status status="PASS" start="2025-10-27T21:51:57.639332" elapsed="0.000000"/>
+</kw>
+<status status="PASS" start="2025-10-27T21:51:57.638343" elapsed="0.000989"/>
+</kw>
+<kw name="Get User By ID" owner="api_resources">
+<kw name="GET On Session" owner="RequestsLibrary">
+<msg time="2025-10-27T21:51:58.774109" level="INFO">GET Request : url=https://reqres.in/api/users/2 
+ path_url=/api/users/2 
+ headers={'User-Agent': 'python-requests/2.32.5', 'Accept-Encoding': 'gzip, deflate', 'Accept': '*/*', 'Connection': 'keep-alive'} 
+ body=None 
+ </msg>
+<msg time="2025-10-27T21:51:58.774109" level="INFO">GET Response : url=https://reqres.in/api/users/2 
+ status=200, reason=OK 
+ headers={'Date': 'Mon, 27 Oct 2025 16:22:09 GMT', 'Content-Type': 'application/json; charset=utf-8', 'Transfer-Encoding': 'chunked', 'Connection': 'keep-alive', 'Access-Control-Allow-Credentials': 'true', 'Access-Control-Allow-Headers': 'Origin, X-Requested-With, Content-Type, Accept, Authorization, x-api-key', 'Access-Control-Allow-Methods': 'GET, POST, PUT, DELETE, OPTIONS', 'Access-Control-Allow-Origin': 'http://localhost:5173', 'etag': 'W/"334-l4nkyILfvcYPQGUAclAvJEuZIac"', 'Nel': '{"report_to":"heroku-nel","response_headers":["Via"],"max_age":3600,"success_fraction":0.01,"failure_fraction":0.1}', 'Ratelimit-Limit': '100', 'Ratelimit-Policy': '100;w=60', 'Ratelimit-Remaining': '76', 'Ratelimit-Reset': '294', 'Referrer-Policy': 'strict-origin-when-cross-origin', 'Report-To': '{"group":"heroku-nel","endpoints":[{"url":"https://nel.heroku.com/reports?s=VKAlLI9WSHJBIPfe7mVOxsc%2B8WXY74dLk%2FZKA0WJzj8%3D\\u0026sid=c4c9725f-1ab0-44d8-820f-430df2718e11\\u0026ts=1761555736"}],"max_age":3600}', 'Reporting-Endpoints': 'heroku-nel="https://nel.heroku.com/reports?s=VKAlLI9WSHJBIPfe7mVOxsc%2B8WXY74dLk%2FZKA0WJzj8%3D&amp;sid=c4c9725f-1ab0-44d8-820f-430df2718e11&amp;ts=1761555736"', 'Server': 'cloudflare', 'Vary': 'Origin, accept-encoding', 'Via': '1.1 heroku-router', 'X-Content-Type-Options': 'nosniff', 'X-Frame-Options': 'DENY', 'X-Powered-By': 'ReqRes.in - Deploy backends in 30 seconds', 'X-Reqres-Docs': 'https://reqres.in', 'X-Reqres-Message': 'This API is powered by ReqRes. Deploy your own backend in 30 seconds!', 'X-Reqres-Templates': 'https://app.reqres.in/templates', 'X-Reqres-Upgrade': 'https://app.reqres.in/upgrade', 'X-Request-Id': '995e8d96-572a-d5e8-fc26-4a4c55ae0b40', 'X-Xss-Protection': '1; mode=block', 'Age': '3764', 'Cache-Control': 'max-age=14400', 'cf-cache-status': 'HIT', 'Content-Encoding': 'gzip', 'CF-RAY': '995387d2cb37a6c5-DEL'} 
+ body={"data":{"id":2,"email":"janet.weaver@reqres.in","first_name":"Janet","last_name":"Weaver","avatar":"https://reqres.in/img/faces/2-image.jpg"},"support":{"url":"https://contentcaddy.io?utm_source=reqres&amp;utm_medium=json&amp;utm_campaign=referral","text":"Tired of writing endless social media content? Let Content Caddy generate it for you."},"_meta":{"powered_by":"🚀 ReqRes - Deploy backends in 30 seconds","upgrade_url":"https://app.reqres.in/upgrade","docs_url":"https://reqres.in","template_gallery":"https://app.reqres.in/templates","message":"This API is powered by ReqRes. Deploy your own backend in 30 seconds!","features":["30 Second Backend Templates","Custom API Endpoints","Data Persistence","Real-time Analytics"],"upgrade_cta":"Upgrade to Pro for unlimited requests, custom endpoints, and data persistence"}} 
+ </msg>
+<msg time="2025-10-27T21:51:58.775107" level="INFO">${response} = &lt;Response [200]&gt;</msg>
+<var>${response}</var>
+<arg>reqres</arg>
+<arg>/users/${user_id}</arg>
+<doc>Sends a GET request on a previously created HTTP Session.</doc>
+<status status="PASS" start="2025-10-27T21:51:57.640348" elapsed="1.134759"/>
+</kw>
+<return>
+<value>${response}</value>
+<status status="PASS" start="2025-10-27T21:51:58.775107" elapsed="0.000000"/>
+</return>
+<msg time="2025-10-27T21:51:58.775107" level="INFO">${response} = &lt;Response [200]&gt;</msg>
+<var>${response}</var>
+<arg>2</arg>
+<status status="PASS" start="2025-10-27T21:51:57.640348" elapsed="1.135755"/>
+</kw>
+<kw name="Should Be Equal As Integers" owner="BuiltIn">
+<msg time="2025-10-27T21:51:58.777103" level="INFO">Argument types are:
+&lt;class 'int'&gt;
+&lt;class 'str'&gt;</msg>
+<arg>${response.status_code}</arg>
+<arg>200</arg>
+<doc>Fails if objects are unequal after converting them to integers.</doc>
+<status status="PASS" start="2025-10-27T21:51:58.776103" elapsed="0.001000"/>
+</kw>
+<kw name="Dictionary Should Contain Key" owner="Collections">
+<arg>${response.json()}</arg>
+<arg>data</arg>
+<doc>Fails if ``key`` is not found from ``dictionary``.</doc>
+<status status="PASS" start="2025-10-27T21:51:58.777103" elapsed="0.001000"/>
+</kw>
+<kw name="Should Be Equal As Integers" owner="BuiltIn">
+<msg time="2025-10-27T21:51:58.779103" level="INFO">Argument types are:
+&lt;class 'int'&gt;
+&lt;class 'str'&gt;</msg>
+<arg>${response.json()["data"]["id"]}</arg>
+<arg>2</arg>
+<doc>Fails if objects are unequal after converting them to integers.</doc>
+<status status="PASS" start="2025-10-27T21:51:58.779103" elapsed="0.000000"/>
+</kw>
+<doc>Verify that fetching an existing user returns 200 and valid data.</doc>
+<status status="PASS" start="2025-10-27T21:51:57.638343" elapsed="1.141760"/>
+</test>
+<test id="s1-s1-t2" name="Get Nonexistent User" line="15">
+<kw name="Initialize Session" owner="api_resources">
+<kw name="Create Session" owner="RequestsLibrary">
+<msg time="2025-10-27T21:51:58.781109" level="INFO">Creating Session using : alias=reqres, url=https://reqres.in/api, headers={},                     cookies={}, auth=None, timeout=None, proxies=None, verify=True,                     debug=0 </msg>
+<arg>reqres</arg>
+<arg>${BASE_URL}</arg>
+<arg>verify=True</arg>
+<doc>Create Session: create a HTTP session to a server</doc>
+<status status="PASS" start="2025-10-27T21:51:58.781109" elapsed="0.000000"/>
+</kw>
+<status status="PASS" start="2025-10-27T21:51:58.781109" elapsed="0.000995"/>
+</kw>
+<kw name="Get User By ID" owner="api_resources">
+<kw name="GET On Session" owner="RequestsLibrary">
+<msg time="2025-10-27T21:52:00.412751" level="INFO">GET Request : url=https://reqres.in/api/users/999 
+ path_url=/api/users/999 
+ headers={'User-Agent': 'python-requests/2.32.5', 'Accept-Encoding': 'gzip, deflate', 'Accept': '*/*', 'Connection': 'keep-alive'} 
+ body=None 
+ </msg>
+<msg time="2025-10-27T21:52:00.412751" level="INFO">GET Response : url=https://reqres.in/api/users/999 
+ status=401, reason=Unauthorized 
+ headers={'Date': 'Mon, 27 Oct 2025 16:22:10 GMT', 'Content-Type': 'application/json; charset=utf-8', 'Content-Length': '27', 'Connection': 'keep-alive', 'Access-Control-Allow-Credentials': 'true', 'Access-Control-Allow-Headers': 'Origin, X-Requested-With, Content-Type, Accept, Authorization, x-api-key', 'Access-Control-Allow-Methods': 'GET, POST, PUT, DELETE, OPTIONS', 'Access-Control-Allow-Origin': 'http://localhost:5173', 'Etag': 'W/"1b-FQ1mIOMgD7jlZN53VsiSdXzsYTY"', 'Nel': '{"report_to":"heroku-nel","response_headers":["Via"],"max_age":3600,"success_fraction":0.01,"failure_fraction":0.1}', 'Ratelimit-Limit': '100', 'Ratelimit-Policy': '100;w=60', 'Ratelimit-Remaining': '99', 'Ratelimit-Reset': '300', 'Referrer-Policy': 'strict-origin-when-cross-origin', 'Report-To': '{"group":"heroku-nel","endpoints":[{"url":"https://nel.heroku.com/reports?s=Ag3IVRRPNCbL99DqfecHneB4UiCDjZ4W0ZHw22FSb5o%3D\\u0026sid=c4c9725f-1ab0-44d8-820f-430df2718e11\\u0026ts=1761582130"}],"max_age":3600}', 'Reporting-Endpoints': 'heroku-nel="https://nel.heroku.com/reports?s=Ag3IVRRPNCbL99DqfecHneB4UiCDjZ4W0ZHw22FSb5o%3D&amp;sid=c4c9725f-1ab0-44d8-820f-430df2718e11&amp;ts=1761582130"', 'Server': 'cloudflare', 'Vary': 'Origin, accept-encoding', 'Via': '1.1 heroku-router', 'X-Content-Type-Options': 'nosniff', 'X-Frame-Options': 'DENY', 'X-Request-Id': '00b20f7f-976a-fc36-3830-72c26c96796d', 'X-Xss-Protection': '1; mode=block', 'cf-cache-status': 'BYPASS', 'CF-RAY': '995387d7091d09ba-DEL'} 
+ body={"error":"Missing API key"} 
+ </msg>
+<msg time="2025-10-27T21:52:00.413747" level="FAIL">HTTPError: 401 Client Error: Unauthorized for url: https://reqres.in/api/users/999</msg>
+<var>${response}</var>
+<arg>reqres</arg>
+<arg>/users/${user_id}</arg>
+<doc>Sends a GET request on a previously created HTTP Session.</doc>
+<status status="FAIL" start="2025-10-27T21:51:58.782104" elapsed="1.635641">HTTPError: 401 Client Error: Unauthorized for url: https://reqres.in/api/users/999</status>
+</kw>
+<return>
+<value>${response}</value>
+<status status="NOT RUN" start="2025-10-27T21:52:00.417745" elapsed="0.000000"/>
+</return>
+<var>${response}</var>
+<arg>999</arg>
+<status status="FAIL" start="2025-10-27T21:51:58.782104" elapsed="1.635641">HTTPError: 401 Client Error: Unauthorized for url: https://reqres.in/api/users/999</status>
+</kw>
+<kw name="Should Be Equal As Integers" owner="BuiltIn">
+<arg>${response.status_code}</arg>
+<arg>404</arg>
+<doc>Fails if objects are unequal after converting them to integers.</doc>
+<status status="NOT RUN" start="2025-10-27T21:52:00.418743" elapsed="0.000000"/>
+</kw>
+<doc>Verify that fetching a nonexistent user returns 404.</doc>
+<status status="FAIL" start="2025-10-27T21:51:58.781109" elapsed="1.638171">HTTPError: 401 Client Error: Unauthorized for url: https://reqres.in/api/users/999</status>
+</test>
+<status status="FAIL" start="2025-10-27T21:51:57.468533" elapsed="2.950747"/>
+</suite>
+<suite id="s1-s2" name="Post User Tests" source="C:\Users\abhis\OneDrive\Desktop\robot-api-tests\tests\post_user_tests.robot">
+<test id="s1-s2-t1" name="Create User Successfully" line="6">
+<kw name="Initialize Session" owner="api_resources">
+<kw name="Create Session" owner="RequestsLibrary">
+<msg time="2025-10-27T21:52:00.423816" level="INFO">Creating Session using : alias=reqres, url=https://reqres.in/api, headers={},                     cookies={}, auth=None, timeout=None, proxies=None, verify=True,                     debug=0 </msg>
+<arg>reqres</arg>
+<arg>${BASE_URL}</arg>
+<arg>verify=True</arg>
+<doc>Create Session: create a HTTP session to a server</doc>
+<status status="PASS" start="2025-10-27T21:52:00.423816" elapsed="0.000000"/>
+</kw>
+<status status="PASS" start="2025-10-27T21:52:00.423816" elapsed="0.000000"/>
+</kw>
+<kw name="Create User" owner="api_resources">
+<kw name="Create Dictionary" owner="BuiltIn">
+<msg time="2025-10-27T21:52:00.430544" level="INFO">${body} = {'name': 'Abhishek Garg', 'job': 'Developer'}</msg>
+<var>${body}</var>
+<arg>name=${name}</arg>
+<arg>job=${job}</arg>
+<doc>Creates and returns a dictionary based on the given ``items``.</doc>
+<status status="PASS" start="2025-10-27T21:52:00.430544" elapsed="0.000000"/>
+</kw>
+<kw name="POST On Session" owner="RequestsLibrary">
+<msg time="2025-10-27T21:52:01.893472" level="INFO">POST Request : url=https://reqres.in/api/users 
+ path_url=/api/users 
+ headers={'User-Agent': 'python-requests/2.32.5', 'Accept-Encoding': 'gzip, deflate', 'Accept': '*/*', 'Connection': 'keep-alive', 'Content-Length': '45', 'Content-Type': 'application/json'} 
+ body=b'{"name": "Abhishek Garg", "job": "Developer"}' 
+ </msg>
+<msg time="2025-10-27T21:52:01.893472" level="INFO">POST Response : url=https://reqres.in/api/users 
+ status=401, reason=Unauthorized 
+ headers={'Date': 'Mon, 27 Oct 2025 16:22:12 GMT', 'Content-Type': 'application/json; charset=utf-8', 'Content-Length': '27', 'Connection': 'keep-alive', 'Access-Control-Allow-Credentials': 'true', 'Access-Control-Allow-Headers': 'Origin, X-Requested-With, Content-Type, Accept, Authorization, x-api-key', 'Access-Control-Allow-Methods': 'GET, POST, PUT, DELETE, OPTIONS', 'Access-Control-Allow-Origin': 'http://localhost:5173', 'Etag': 'W/"1b-FQ1mIOMgD7jlZN53VsiSdXzsYTY"', 'Nel': '{"report_to":"heroku-nel","response_headers":["Via"],"max_age":3600,"success_fraction":0.01,"failure_fraction":0.1}', 'Ratelimit-Limit': '100', 'Ratelimit-Policy': '100;w=60', 'Ratelimit-Remaining': '98', 'Ratelimit-Reset': '299', 'Referrer-Policy': 'strict-origin-when-cross-origin', 'Report-To': '{"group":"heroku-nel","endpoints":[{"url":"https://nel.heroku.com/reports?s=QUHaYKlNKEBVoLEiNs61QiDvONfLojTEOxcrcXoyU98%3D\\u0026sid=c4c9725f-1ab0-44d8-820f-430df2718e11\\u0026ts=1761582131"}],"max_age":3600}', 'Reporting-Endpoints': 'heroku-nel="https://nel.heroku.com/reports?s=QUHaYKlNKEBVoLEiNs61QiDvONfLojTEOxcrcXoyU98%3D&amp;sid=c4c9725f-1ab0-44d8-820f-430df2718e11&amp;ts=1761582131"', 'Server': 'cloudflare', 'Vary': 'Origin', 'Via': '1.1 heroku-router', 'X-Content-Type-Options': 'nosniff', 'X-Frame-Options': 'DENY', 'X-Request-Id': 'bdf9ea62-8c46-45ec-421a-932b7957ed1c', 'X-Xss-Protection': '1; mode=block', 'cf-cache-status': 'DYNAMIC', 'CF-RAY': '995387e0fdf1a7f4-DEL'} 
+ body={"error":"Missing API key"} 
+ </msg>
+<msg time="2025-10-27T21:52:01.893472" level="FAIL">HTTPError: 401 Client Error: Unauthorized for url: https://reqres.in/api/users</msg>
+<var>${response}</var>
+<arg>reqres</arg>
+<arg>/users</arg>
+<arg>json=${body}</arg>
+<doc>Sends a POST request on a previously created HTTP Session.</doc>
+<status status="FAIL" start="2025-10-27T21:52:00.430544" elapsed="1.463939">HTTPError: 401 Client Error: Unauthorized for url: https://reqres.in/api/users</status>
+</kw>
+<return>
+<value>${response}</value>
+<status status="NOT RUN" start="2025-10-27T21:52:01.894483" elapsed="0.000000"/>
+</return>
+<var>${response}</var>
+<arg>Abhishek Garg</arg>
+<arg>Developer</arg>
+<status status="FAIL" start="2025-10-27T21:52:00.430544" elapsed="1.463939">HTTPError: 401 Client Error: Unauthorized for url: https://reqres.in/api/users</status>
+</kw>
+<kw name="Should Be Equal As Integers" owner="BuiltIn">
+<arg>${response.status_code}</arg>
+<arg>201</arg>
+<doc>Fails if objects are unequal after converting them to integers.</doc>
+<status status="NOT RUN" start="2025-10-27T21:52:01.894483" elapsed="0.000000"/>
+</kw>
+<kw name="Dictionary Should Contain Key" owner="Collections">
+<arg>${response.json()}</arg>
+<arg>id</arg>
+<doc>Fails if ``key`` is not found from ``dictionary``.</doc>
+<status status="NOT RUN" start="2025-10-27T21:52:01.895483" elapsed="0.000000"/>
+</kw>
+<kw name="Dictionary Should Contain Key" owner="Collections">
+<arg>${response.json()}</arg>
+<arg>createdAt</arg>
+<doc>Fails if ``key`` is not found from ``dictionary``.</doc>
+<status status="NOT RUN" start="2025-10-27T21:52:01.895483" elapsed="0.000000"/>
+</kw>
+<doc>Verify that creating a user returns 201 and includes expected fields.</doc>
+<status status="FAIL" start="2025-10-27T21:52:00.422416" elapsed="1.473067">HTTPError: 401 Client Error: Unauthorized for url: https://reqres.in/api/users</status>
+</test>
+<test id="s1-s2-t2" name="Create User Without Name" line="15">
+<kw name="Initialize Session" owner="api_resources">
+<kw name="Create Session" owner="RequestsLibrary">
+<msg time="2025-10-27T21:52:01.900000" level="INFO">Creating Session using : alias=reqres, url=https://reqres.in/api, headers={},                     cookies={}, auth=None, timeout=None, proxies=None, verify=True,                     debug=0 </msg>
+<arg>reqres</arg>
+<arg>${BASE_URL}</arg>
+<arg>verify=True</arg>
+<doc>Create Session: create a HTTP session to a server</doc>
+<status status="PASS" start="2025-10-27T21:52:01.900000" elapsed="0.001331"/>
+</kw>
+<status status="PASS" start="2025-10-27T21:52:01.899002" elapsed="0.002329"/>
+</kw>
+<kw name="Create Dictionary" owner="BuiltIn">
+<msg time="2025-10-27T21:52:01.901837" level="INFO">${body} = {'job': 'Tester'}</msg>
+<var>${body}</var>
+<arg>job=Tester</arg>
+<doc>Creates and returns a dictionary based on the given ``items``.</doc>
+<status status="PASS" start="2025-10-27T21:52:01.901837" elapsed="0.000000"/>
+</kw>
+<kw name="Post Request" owner="RequestsLibrary">
+<msg time="2025-10-27T21:52:01.901837" level="WARN">Keyword 'RequestsLibrary.Post Request' is deprecated. Please use `POST On Session` instead.</msg>
+<msg time="2025-10-27T21:52:02.961288" level="INFO">POST Request : url=https://reqres.in/api/users 
+ path_url=/api/users 
+ headers={'User-Agent': 'python-requests/2.32.5', 'Accept-Encoding': 'gzip, deflate', 'Accept': '*/*', 'Connection': 'keep-alive', 'Content-Length': '10'} 
+ body=job=Tester 
+ </msg>
+<msg time="2025-10-27T21:52:02.962291" level="INFO">POST Response : url=https://reqres.in/api/users 
+ status=401, reason=Unauthorized 
+ headers={'Date': 'Mon, 27 Oct 2025 16:22:13 GMT', 'Content-Type': 'application/json; charset=utf-8', 'Content-Length': '27', 'Connection': 'keep-alive', 'Access-Control-Allow-Credentials': 'true', 'Access-Control-Allow-Headers': 'Origin, X-Requested-With, Content-Type, Accept, Authorization, x-api-key', 'Access-Control-Allow-Methods': 'GET, POST, PUT, DELETE, OPTIONS', 'Access-Control-Allow-Origin': 'http://localhost:5173', 'Etag': 'W/"1b-FQ1mIOMgD7jlZN53VsiSdXzsYTY"', 'Nel': '{"report_to":"heroku-nel","response_headers":["Via"],"max_age":3600,"success_fraction":0.01,"failure_fraction":0.1}', 'Ratelimit-Limit': '100', 'Ratelimit-Policy': '100;w=60', 'Ratelimit-Remaining': '97', 'Ratelimit-Reset': '298', 'Referrer-Policy': 'strict-origin-when-cross-origin', 'Report-To': '{"group":"heroku-nel","endpoints":[{"url":"https://nel.heroku.com/reports?s=0CbpJCUYN11ZTPBFt13XBFgzbRDGH5DBF8YVkArNVEI%3D\\u0026sid=c4c9725f-1ab0-44d8-820f-430df2718e11\\u0026ts=1761582132"}],"max_age":3600}', 'Reporting-Endpoints': 'heroku-nel="https://nel.heroku.com/reports?s=0CbpJCUYN11ZTPBFt13XBFgzbRDGH5DBF8YVkArNVEI%3D&amp;sid=c4c9725f-1ab0-44d8-820f-430df2718e11&amp;ts=1761582132"', 'Server': 'cloudflare', 'Vary': 'Origin', 'Via': '1.1 heroku-router', 'X-Content-Type-Options': 'nosniff', 'X-Frame-Options': 'DENY', 'X-Request-Id': 'b078f261-bb7c-f14d-d4e0-da1afefc90c1', 'X-Xss-Protection': '1; mode=block', 'cf-cache-status': 'DYNAMIC', 'CF-RAY': '995387ea297b09ba-DEL'} 
+ body={"error":"Missing API key"} 
+ </msg>
+<msg time="2025-10-27T21:52:02.962291" level="INFO">${response} = &lt;Response [401]&gt;</msg>
+<var>${response}</var>
+<arg>reqres</arg>
+<arg>/users</arg>
+<arg>data=${body}</arg>
+<doc>*DEPRECATED* Please use `POST On Session` instead.</doc>
+<status status="PASS" start="2025-10-27T21:52:01.901837" elapsed="1.060454"/>
+</kw>
+<kw name="Log To Console" owner="BuiltIn">
+<arg>${response.json()}</arg>
+<doc>Logs the given message to the console.</doc>
+<status status="PASS" start="2025-10-27T21:52:02.962291" elapsed="0.001017"/>
+</kw>
+<kw name="Should Be True" owner="BuiltIn">
+<msg time="2025-10-27T21:52:02.964290" level="FAIL">'401 in [200, 201, 400]' should be true.</msg>
+<arg>${response.status_code} in [200, 201, 400]</arg>
+<doc>Fails if the given condition is not true.</doc>
+<status status="FAIL" start="2025-10-27T21:52:02.964290" elapsed="0.000000">'401 in [200, 201, 400]' should be true.</status>
+</kw>
+<doc>Verify that creating a user without name may result in mock response.</doc>
+<status status="FAIL" start="2025-10-27T21:52:01.897991" elapsed="1.066299">'401 in [200, 201, 400]' should be true.</status>
+</test>
+<status status="FAIL" start="2025-10-27T21:52:00.420409" elapsed="2.544879"/>
+</suite>
+<suite id="s1-s3" name="Put User Tests" source="C:\Users\abhis\OneDrive\Desktop\robot-api-tests\tests\put_user_tests.robot">
+<test id="s1-s3-t1" name="Update User Successfully" line="6">
+<kw name="Initialize Session" owner="api_resources">
+<kw name="Create Session" owner="RequestsLibrary">
+<msg time="2025-10-27T21:52:02.970288" level="INFO">Creating Session using : alias=reqres, url=https://reqres.in/api, headers={},                     cookies={}, auth=None, timeout=None, proxies=None, verify=True,                     debug=0 </msg>
+<arg>reqres</arg>
+<arg>${BASE_URL}</arg>
+<arg>verify=True</arg>
+<doc>Create Session: create a HTTP session to a server</doc>
+<status status="PASS" start="2025-10-27T21:52:02.970288" elapsed="0.000000"/>
+</kw>
+<status status="PASS" start="2025-10-27T21:52:02.969287" elapsed="0.001001"/>
+</kw>
+<kw name="Update User" owner="api_resources">
+<kw name="Create Dictionary" owner="BuiltIn">
+<msg time="2025-10-27T21:52:02.971289" level="INFO">${body} = {'name': 'Abhishek Garg', 'job': 'Manager'}</msg>
+<var>${body}</var>
+<arg>name=${name}</arg>
+<arg>job=${job}</arg>
+<doc>Creates and returns a dictionary based on the given ``items``.</doc>
+<status status="PASS" start="2025-10-27T21:52:02.971289" elapsed="0.000000"/>
+</kw>
+<kw name="PUT On Session" owner="RequestsLibrary">
+<msg time="2025-10-27T21:52:04.149252" level="INFO">PUT Request : url=https://reqres.in/api/users/2 
+ path_url=/api/users/2 
+ headers={'User-Agent': 'python-requests/2.32.5', 'Accept-Encoding': 'gzip, deflate', 'Accept': '*/*', 'Connection': 'keep-alive', 'Content-Length': '43', 'Content-Type': 'application/json'} 
+ body=b'{"name": "Abhishek Garg", "job": "Manager"}' 
+ </msg>
+<msg time="2025-10-27T21:52:04.149252" level="INFO">PUT Response : url=https://reqres.in/api/users/2 
+ status=401, reason=Unauthorized 
+ headers={'Date': 'Mon, 27 Oct 2025 16:22:14 GMT', 'Content-Type': 'application/json; charset=utf-8', 'Content-Length': '27', 'Connection': 'keep-alive', 'Access-Control-Allow-Credentials': 'true', 'Access-Control-Allow-Headers': 'Origin, X-Requested-With, Content-Type, Accept, Authorization, x-api-key', 'Access-Control-Allow-Methods': 'GET, POST, PUT, DELETE, OPTIONS', 'Access-Control-Allow-Origin': 'http://localhost:5173', 'Etag': 'W/"1b-FQ1mIOMgD7jlZN53VsiSdXzsYTY"', 'Nel': '{"report_to":"heroku-nel","response_headers":["Via"],"max_age":3600,"success_fraction":0.01,"failure_fraction":0.1}', 'Ratelimit-Limit': '100', 'Ratelimit-Policy': '100;w=60', 'Ratelimit-Remaining': '96', 'Ratelimit-Reset': '297', 'Referrer-Policy': 'strict-origin-when-cross-origin', 'Report-To': '{"group":"heroku-nel","endpoints":[{"url":"https://nel.heroku.com/reports?s=Fo0ICuqwdrUo97Lz8%2B1vjg4iTi3hKwnD1p16igorVu4%3D\\u0026sid=c4c9725f-1ab0-44d8-820f-430df2718e11\\u0026ts=1761582134"}],"max_age":3600}', 'Reporting-Endpoints': 'heroku-nel="https://nel.heroku.com/reports?s=Fo0ICuqwdrUo97Lz8%2B1vjg4iTi3hKwnD1p16igorVu4%3D&amp;sid=c4c9725f-1ab0-44d8-820f-430df2718e11&amp;ts=1761582134"', 'Server': 'cloudflare', 'Vary': 'Origin, accept-encoding', 'Via': '1.1 heroku-router', 'X-Content-Type-Options': 'nosniff', 'X-Frame-Options': 'DENY', 'X-Request-Id': '2cdc43f1-11e6-7f4b-2d91-af0a19892507', 'X-Xss-Protection': '1; mode=block', 'cf-cache-status': 'DYNAMIC', 'CF-RAY': '995387f0a95ea6c9-DEL'} 
+ body={"error":"Missing API key"} 
+ </msg>
+<msg time="2025-10-27T21:52:04.150369" level="FAIL">HTTPError: 401 Client Error: Unauthorized for url: https://reqres.in/api/users/2</msg>
+<var>${response}</var>
+<arg>reqres</arg>
+<arg>/users/${user_id}</arg>
+<arg>json=${body}</arg>
+<doc>Sends a PUT request on a previously created HTTP Session.</doc>
+<status status="FAIL" start="2025-10-27T21:52:02.971289" elapsed="1.180074">HTTPError: 401 Client Error: Unauthorized for url: https://reqres.in/api/users/2</status>
+</kw>
+<return>
+<value>${response}</value>
+<status status="NOT RUN" start="2025-10-27T21:52:04.151363" elapsed="0.000000"/>
+</return>
+<var>${response}</var>
+<arg>2</arg>
+<arg>Abhishek Garg</arg>
+<arg>Manager</arg>
+<status status="FAIL" start="2025-10-27T21:52:02.970288" elapsed="1.181075">HTTPError: 401 Client Error: Unauthorized for url: https://reqres.in/api/users/2</status>
+</kw>
+<kw name="Should Be Equal As Integers" owner="BuiltIn">
+<arg>${response.status_code}</arg>
+<arg>200</arg>
+<doc>Fails if objects are unequal after converting them to integers.</doc>
+<status status="NOT RUN" start="2025-10-27T21:52:04.152377" elapsed="0.000000"/>
+</kw>
+<kw name="Dictionary Should Contain Key" owner="Collections">
+<arg>${response.json()}</arg>
+<arg>updatedAt</arg>
+<doc>Fails if ``key`` is not found from ``dictionary``.</doc>
+<status status="NOT RUN" start="2025-10-27T21:52:04.153272" elapsed="0.000000"/>
+</kw>
+<doc>Verify that updating user data returns 200 and includes updatedAt.</doc>
+<status status="FAIL" start="2025-10-27T21:52:02.969287" elapsed="1.183985">HTTPError: 401 Client Error: Unauthorized for url: https://reqres.in/api/users/2</status>
+</test>
+<test id="s1-s3-t2" name="Update User With Empty Data" line="14">
+<kw name="Initialize Session" owner="api_resources">
+<kw name="Create Session" owner="RequestsLibrary">
+<msg time="2025-10-27T21:52:04.157269" level="INFO">Creating Session using : alias=reqres, url=https://reqres.in/api, headers={},                     cookies={}, auth=None, timeout=None, proxies=None, verify=True,                     debug=0 </msg>
+<arg>reqres</arg>
+<arg>${BASE_URL}</arg>
+<arg>verify=True</arg>
+<doc>Create Session: create a HTTP session to a server</doc>
+<status status="PASS" start="2025-10-27T21:52:04.156270" elapsed="0.000999"/>
+</kw>
+<status status="PASS" start="2025-10-27T21:52:04.156270" elapsed="0.000999"/>
+</kw>
+<kw name="Create Dictionary" owner="BuiltIn">
+<msg time="2025-10-27T21:52:04.158270" level="INFO">${body} = {}</msg>
+<var>${body}</var>
+<doc>Creates and returns a dictionary based on the given ``items``.</doc>
+<status status="PASS" start="2025-10-27T21:52:04.157269" elapsed="0.001001"/>
+</kw>
+<kw name="Put Request" owner="RequestsLibrary">
+<msg time="2025-10-27T21:52:04.158270" level="WARN">Keyword 'RequestsLibrary.Put Request' is deprecated. Please use `PUT On Session` instead.</msg>
+<msg time="2025-10-27T21:52:04.959548" level="INFO">PUT Request : url=https://reqres.in/api/users/2 
+ path_url=/api/users/2 
+ headers={'User-Agent': 'python-requests/2.32.5', 'Accept-Encoding': 'gzip, deflate', 'Accept': '*/*', 'Connection': 'keep-alive', 'Content-Length': '0'} 
+ body=None 
+ </msg>
+<msg time="2025-10-27T21:52:04.959548" level="INFO">PUT Response : url=https://reqres.in/api/users/2 
+ status=401, reason=Unauthorized 
+ headers={'Date': 'Mon, 27 Oct 2025 16:22:15 GMT', 'Content-Type': 'application/json; charset=utf-8', 'Content-Length': '27', 'Connection': 'keep-alive', 'Access-Control-Allow-Credentials': 'true', 'Access-Control-Allow-Headers': 'Origin, X-Requested-With, Content-Type, Accept, Authorization, x-api-key', 'Access-Control-Allow-Methods': 'GET, POST, PUT, DELETE, OPTIONS', 'Access-Control-Allow-Origin': 'http://localhost:5173', 'Etag': 'W/"1b-FQ1mIOMgD7jlZN53VsiSdXzsYTY"', 'Nel': '{"report_to":"heroku-nel","response_headers":["Via"],"max_age":3600,"success_fraction":0.01,"failure_fraction":0.1}', 'Ratelimit-Limit': '100', 'Ratelimit-Policy': '100;w=60', 'Ratelimit-Remaining': '95', 'Ratelimit-Reset': '296', 'Referrer-Policy': 'strict-origin-when-cross-origin', 'Report-To': '{"group":"heroku-nel","endpoints":[{"url":"https://nel.heroku.com/reports?s=C9MrkPIMbb7ywozg9Aw2YkT9NrVWGBDuem3ua0NeHo4%3D\\u0026sid=c4c9725f-1ab0-44d8-820f-430df2718e11\\u0026ts=1761582135"}],"max_age":3600}', 'Reporting-Endpoints': 'heroku-nel="https://nel.heroku.com/reports?s=C9MrkPIMbb7ywozg9Aw2YkT9NrVWGBDuem3ua0NeHo4%3D&amp;sid=c4c9725f-1ab0-44d8-820f-430df2718e11&amp;ts=1761582135"', 'Server': 'cloudflare', 'Vary': 'Origin, accept-encoding', 'Via': '1.1 heroku-router', 'X-Content-Type-Options': 'nosniff', 'X-Frame-Options': 'DENY', 'X-Request-Id': 'c1626e97-9ac7-16ea-82d9-08eb9a0b0bc3', 'X-Xss-Protection': '1; mode=block', 'cf-cache-status': 'DYNAMIC', 'CF-RAY': '995387f85af7a707-DEL'} 
+ body={"error":"Missing API key"} 
+ </msg>
+<msg time="2025-10-27T21:52:04.959548" level="INFO">${response} = &lt;Response [401]&gt;</msg>
+<var>${response}</var>
+<arg>reqres</arg>
+<arg>/users/2</arg>
+<arg>data=${body}</arg>
+<doc>*DEPRECATED* Please use `PUT On Session` instead.</doc>
+<status status="PASS" start="2025-10-27T21:52:04.158270" elapsed="0.801278"/>
+</kw>
+<kw name="Should Be Equal As Integers" owner="BuiltIn">
+<msg time="2025-10-27T21:52:04.960548" level="INFO">Argument types are:
+&lt;class 'int'&gt;
+&lt;class 'str'&gt;</msg>
+<msg time="2025-10-27T21:52:04.960548" level="FAIL">401 != 200</msg>
+<arg>${response.status_code}</arg>
+<arg>200</arg>
+<doc>Fails if objects are unequal after converting them to integers.</doc>
+<status status="FAIL" start="2025-10-27T21:52:04.959548" elapsed="0.001000">401 != 200</status>
+</kw>
+<doc>Verify behavior when sending empty body.</doc>
+<status status="FAIL" start="2025-10-27T21:52:04.155270" elapsed="0.805278">401 != 200</status>
+</test>
+<status status="FAIL" start="2025-10-27T21:52:02.966289" elapsed="1.995259"/>
+</suite>
+<status status="FAIL" start="2025-10-27T21:51:57.450523" elapsed="7.512025"/>
+</suite>
+<statistics>
+<total>
+<stat pass="1" fail="5" skip="0">All Tests</stat>
+</total>
+<tag>
+</tag>
+<suite>
+<stat name="Tests" id="s1" pass="1" fail="5" skip="0">Tests</stat>
+<stat name="Get User Tests" id="s1-s1" pass="1" fail="1" skip="0">Tests.Get User Tests</stat>
+<stat name="Post User Tests" id="s1-s2" pass="0" fail="2" skip="0">Tests.Post User Tests</stat>
+<stat name="Put User Tests" id="s1-s3" pass="0" fail="2" skip="0">Tests.Put User Tests</stat>
+</suite>
+</statistics>
+<errors>
+<msg time="2025-10-27T21:52:01.901837" level="WARN">Keyword 'RequestsLibrary.Post Request' is deprecated. Please use `POST On Session` instead.</msg>
+<msg time="2025-10-27T21:52:04.158270" level="WARN">Keyword 'RequestsLibrary.Put Request' is deprecated. Please use `PUT On Session` instead.</msg>
+</errors>
+</robot>
